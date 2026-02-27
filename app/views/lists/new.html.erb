@@ -1,0 +1,22 @@
+<h1>Create a New List</h1>
+
+<%= form_with model: @list do |f| %>
+  <% if @list.errors.any? %>
+    <ul>
+      <% @list.errors.full_messages.each do |message| %>
+        <li><%= message %></li>
+      <% end %>
+    </ul>
+  <% end %>
+
+  <p>
+    <%= f.label :name %><br>
+    <%= f.text_field :name %>
+  </p>
+
+  <p>
+    <%= f.submit "Create List" %>
+  </p>
+<% end %>
+
+<p><%= link_to "Back to lists", lists_path %></p>

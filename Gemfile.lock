@@ -336,6 +336,9 @@ GEM
       ffi (~> 1.12)
       logger
     securerandom (0.4.1)
+    simple_form (5.4.1)
+      actionpack (>= 7.0)
+      activemodel (>= 7.0)
     solid_cable (3.0.12)
       actioncable (>= 7.2)
       activejob (>= 7.2)
@@ -418,6 +421,7 @@ DEPENDENCIES
   rails-controller-testing
   rspec-rails
   rubocop-rails-omakase
+  simple_form (~> 5.4)
   solid_cable
   solid_cache
   solid_queue
